@@ -1,0 +1,148 @@
+{
+  "areas": {
+    "A": {
+      "weight": {
+        "L1": 1,
+        "L2": 1
+      },
+      "min": 3
+    },
+    "B": {
+      "weight": {
+        "L2": 1
+      },
+      "min": 2
+    }
+  },
+  "cycles": {
+    "L1": {
+      "period": 4,
+      "on": [
+        0,
+        2
+      ],
+      "level": 4,
+      "phase": [
+        0,
+        0
+      ]
+    },
+    "L2": {
+      "period": 4,
+      "on": [
+        0,
+        2
+      ],
+      "level": 4,
+      "phase": [
+        0,
+        2
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "C1",
+      "zone": "A",
+      "window": [
+        0,
+        8
+      ],
+      "exposures": [
+        1,
+        2
+      ],
+      "bandMax": 3
+    },
+    {
+      "id": "C2",
+      "zone": "B",
+      "window": [
+        4,
+        12
+      ],
+      "exposures": [
+        2,
+        4
+      ],
+      "bandMax": 1
+    }
+  ],
+  "options": [
+    {
+      "lamp": "L2",
+      "phase": 2,
+      "load": 4
+    },
+    {
+      "lamp": "L2",
+      "phase": 0,
+      "steady": true,
+      "load": 8
+    }
+  ],
+  "circuit": {
+    "limit": 10,
+    "L1": 4
+  },
+  "events": [
+    {
+      "device": "L2",
+      "kind": "ack",
+      "phase": 2,
+      "revision": 3
+    },
+    {
+      "device": "C1",
+      "kind": "band",
+      "revision": 2,
+      "span": [
+        0,
+        4
+      ],
+      "variation": [
+        0,
+        2
+      ]
+    },
+    {
+      "device": "L2",
+      "kind": "phase",
+      "revision": 3,
+      "span": [
+        4,
+        8
+      ],
+      "phase": [
+        2,
+        2
+      ]
+    },
+    {
+      "device": "C2",
+      "kind": "band",
+      "revision": 3,
+      "span": [
+        4,
+        8
+      ],
+      "variation": [
+        0,
+        4
+      ]
+    },
+    {
+      "device": "M",
+      "kind": "meter",
+      "zone": "A",
+      "span": [
+        4,
+        8
+      ],
+      "level": [
+        4,
+        4
+      ]
+    }
+  ]
+}
