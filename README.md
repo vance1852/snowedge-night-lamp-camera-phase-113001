@@ -4,7 +4,7 @@ fixtures/program.txt 保存源声明或示例规程。fixtures/records.json 保�
 
 ## 交换约定
 
-cycles 中的 on 是每周期亮灯半开段；phase 是本地观测相位。meter、band 表示范围的实际读回。ack 只记录下发确认。
+cycles 中的 on 是每周期亮灯半开段；phase 是相对共同节拍的偏移范围。区域 min 是完整周期的平均实照下限，bandMax 是同一预约曝光序列的每帧平均亮度差上限。meter、band 为实际读回。ack 只记录下发确认。
 
 ## 读取资料
 
